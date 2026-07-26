@@ -1,0 +1,26 @@
+# Build outputs
+**/target/
+**/build/
+**/bin/
+*.class
+
+# IDE and OS files
+.idea/
+**/.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+.attach_pid*
+
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+**/.oci/*
+!**/.oci/README.md
+*.pem
+*.key
+
+# Temporary import data
+.import-tmp/
+
